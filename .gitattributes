@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 *.mp4
+=======
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+>>>>>>> 42d28f546892d16d5b43999803c3969e56eeb2b7
