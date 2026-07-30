@@ -1,0 +1,46 @@
+/* id selector*/
+#p12{
+    color: aqua;
+}
+
+/*class*/
+
+.ht2{
+    color: red;
+}
+
+/*element*/
+
+/*p{
+    color: blueviolet;
+}
+
+/*grouping*/
+
+#p12,.ht2,p{
+    font-style: italic;
+}
+
+/*unversal */
+*{
+    background-color: azure;
+}
+/* descendent cs*/
+div p{
+    color: red;
+}
+
+/*child cs*/
+div>p{
+    background:linear-gradient(white,pink);
+}
+
+/*adjscent sibling cs*/
+div+p{
+    color: greenyellow;
+}
+
+/* general silbling cs*/
+div~p{
+    background-color: coral;
+}

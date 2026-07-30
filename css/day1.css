@@ -1,0 +1,10 @@
+/*using external css link to html code */
+
+h3{
+    color: aqua
+}
+
+/*using the important keywords*/
+h3{
+    color: chartreuse !important;
+}
