@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Element Example</title>
+    <style>
+        /* ::before */
+        h2::before {
+            content: "★ ";
+            color: red;
+        }
+
+        /* ::after */
+        h2::after {
+            content: " ★";
+            color: blue;
+        }
+
+        /* ::first-letter */
+        p::first-letter {
+            font-size: 30px;
+            color: green;
+            font-weight: bold;
+        }
+
+        /* ::first-line */
+        p::first-line {
+            color: purple;
+        }
+
+        /* ::selection */
+        p::selection {
+            background-color: yellow;
+            color: red;
+        }
+
+        /* ::placeholder */
+        input::placeholder {
+            color: gray;
+            font-style: italic;
+        }
+
+        /* ::marker */
+        li::marker {
+            color: blue;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>CSS Pseudo Elements</h2>
+
+    <p>
+        Welcome to CSS. This paragraph demonstrates the first-letter,
+        first-line, and selection pseudo-elements.
+    </p>
+
+    <input type="text" placeholder="Enter your name">
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+</body>
+</html>

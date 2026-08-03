@@ -1,0 +1,65 @@
+button:hover {
+    background-color: blue;
+    color: white;
+}
+
+input:focus {
+    border: 2px solid green;
+}
+
+ /* :link */
+        a:link {
+            color: blue;
+        }
+
+        /* :visited */
+        a:visited {
+            color: purple;
+        }
+
+        /* :hover */
+        a:hover {
+            color: red;
+        }
+
+        /* :active */
+        a:active {
+            color: green;
+        }
+
+        /* :focus */
+        input:focus {
+            border: 2px solid blue;
+            background-color: lightyellow;
+        }
+
+        /* :first-child */
+        li:first-child {
+            color: red;
+        }
+
+        /* :last-child */
+        li:last-child {
+            color: green;
+        }
+
+        /* :nth-child */
+        li:nth-child(2) {
+            color: orange;
+        }
+
+        /* :checked */
+        input:checked + label {
+            color: blue;
+            font-weight: bold;
+        }
+
+        /* :disabled */
+        input:disabled {
+            background-color: lightgray;
+        }
+
+        /* :enabled */
+        input:enabled {
+            border: 2px solid black;
+        }
