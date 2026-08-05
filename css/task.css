@@ -1,0 +1,101 @@
+body{
+    background:linear-gradient(45deg,#236197,#8e44ad,#16a085,#12f39d);
+    background-size:400% 400%;
+    animation:bgMove 8s infinite alternate;
+}
+
+@keyframes bgMove{
+    0%{background-position:left;}
+    100%{background-position:right;}
+}
+
+body div{
+    position:absolute;
+}
+
+body div img{
+    width:120px;
+    height:120px;
+    border-radius:10px;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+/* Top */
+#img1{
+    left:45%;
+    top:-150px;
+    animation:topMove 4s infinite alternate ease-in-out;
+    box-shadow:0 0 20px cyan;
+}
+
+/* Bottom */
+#img2{
+    left:45%;
+    bottom:-150px;
+    animation:bottomMove 4s infinite alternate ease-in-out;
+    box-shadow:0 0 35px yellow;
+}
+
+/* Left */
+#img3{
+    left:-150px;
+    top:40%;
+    animation:leftMove 4s infinite alternate ease-in-out;
+    box-shadow:0 0 40px deeppink;
+}
+
+/* Right */
+#img4{
+    right:-150px;
+    top:40%;
+    animation:rightMove 4s infinite alternate ease-in-out;
+    box-shadow:0 0 45px lime;
+}
+
+/* Keyframes */
+
+@keyframes topMove{
+    from{
+        top:-150px;
+        transform:rotate(0deg);
+    }
+    to{
+        top:40%;
+        transform:rotate(360deg);
+    }
+    
+}
+
+@keyframes bottomMove{
+    from{
+        bottom:-150px;
+        transform:rotate(0deg);
+    }
+    to{
+        bottom:40%;
+        transform:rotate(360deg);
+    }
+}
+
+@keyframes leftMove{
+    from{
+        left:-150px;
+        transform:rotate(0deg);
+    }
+    to{
+        left:40%;
+        transform:rotate(360deg);
+    }
+}
+
+@keyframes rightMove{
+    from{
+        right:-150px;
+        transform:rotate(0deg);
+    }
+    to{
+        right:40%;
+        transform:rotate(360deg);
+    }
+} 

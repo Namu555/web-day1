@@ -1,0 +1,27 @@
+#container{
+    height:200px;
+    width:200px;
+
+
+
+
+}
+img{
+    height:200px;
+    width:200px;
+}
+.over{
+    height:200px;
+    width:200px;
+    background:linear-gradient(135deg,#0f2027,#203a43);
+    position:absolute;
+    top: 10px;
+    opacity:1.3;
+    
+
+}
+#container:hover .over{
+    opacity:0.5;
+}
+
+
