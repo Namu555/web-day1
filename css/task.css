@@ -24,16 +24,16 @@ body div img{
 /* Top */
 #img1{
     left:45%;
-    top:-150px;
-    animation:topMove 4s infinite alternate ease-in-out;
+    top:150px;
+    animation:topMove 2s infinite alternate ease-in-out;
     box-shadow:0 0 20px cyan;
 }
 
 /* Bottom */
 #img2{
     left:45%;
-    bottom:-150px;
-    animation:bottomMove 4s infinite alternate ease-in-out;
+    bottom:150px;
+    animation:bottomMove 2s infinite alternate ease-in-out;
     box-shadow:0 0 35px yellow;
 }
 
@@ -41,7 +41,7 @@ body div img{
 #img3{
     left:-150px;
     top:40%;
-    animation:leftMove 4s infinite alternate ease-in-out;
+    animation:leftMove 2s infinite alternate ease-in-out;
     box-shadow:0 0 40px deeppink;
 }
 
@@ -49,7 +49,7 @@ body div img{
 #img4{
     right:-150px;
     top:40%;
-    animation:rightMove 4s infinite alternate ease-in-out;
+    animation:rightMove 2s infinite alternate ease-in-out;
     box-shadow:0 0 45px lime;
 }
 
