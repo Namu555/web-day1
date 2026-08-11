@@ -74,3 +74,13 @@ console.log(typeof(q));
 let x=true
 console.log(x);
 console.log(typeof(x));
+
+//addtion//
+
+let v=10;
+
+let w=5;
+ console.log(v + w);
+
+
+ 
